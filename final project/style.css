@@ -1,0 +1,319 @@
+
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* HEADER */
+
+header {
+    background: linear-gradient(135deg, #123456, #2474a6);
+    color: white;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+header h1 span {
+    color: #ffbd59;
+}
+
+header p {
+    font-size: 17px;
+}
+
+/* NAVIGATION */
+
+nav {
+    background-color: #102b43;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffbd59;
+}
+
+/* HOMEPAGE */
+
+.hero {
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #dceeff, #ffffff);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #123456;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+
+.button,
+.form-box button,
+.contact button {
+    display: inline-block;
+    background-color: #123456;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover,
+.form-box button:hover,
+.contact button:hover {
+    background-color: #f0a52b;
+    color: #222;
+}
+
+/* TITLES */
+
+.title {
+    font-size: 30px;
+    color: #123456;
+    margin: 35px 10px;
+}
+
+/* DESTINATION AND PLAN CONTAINER */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* CARDS */
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #123456;
+    font-size: 23px;
+    margin: 10px 0;
+}
+
+.card h2 {
+    color: #e99b28;
+    font-size: 30px;
+    margin: 12px;
+}
+
+.card p {
+    margin: 10px 0;
+}
+
+/* DESTINATION IMAGES */
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+/* DESTINATION LINKS */
+
+.trip-link {
+    display: block;
+    color: #333;
+    text-decoration: none;
+}
+
+.trip-link strong {
+    display: inline-block;
+    color: #2474a6;
+    margin-top: 12px;
+}
+
+/* CITY PAGE IMAGES */
+
+.destination-image {
+    display: block;
+    width: 85%;
+    max-width: 950px;
+    height: 400px;
+    object-fit: cover;
+    margin: 30px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* CITY FACTS */
+
+.trip-details {
+    background-color: white;
+    max-width: 750px;
+    width: 85%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.trip-details h2 {
+    color: #123456;
+    margin-bottom: 20px;
+}
+
+.trip-details p {
+    margin: 15px 0;
+    font-size: 17px;
+}
+
+/* BOOKING FORM */
+
+.form-box,
+.contact {
+    background-color: white;
+    max-width: 500px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+.form-box h2,
+.contact h2 {
+    color: #123456;
+    margin-bottom: 20px;
+}
+
+/* INPUTS */
+
+.form-box input,
+.contact input,
+.contact select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background-color: #fff;
+}
+
+.contact label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-top: 12px;
+    color: #123456;
+}
+
+.form-box input:focus,
+.contact input:focus,
+.contact select:focus {
+    outline: none;
+    border-color: #2474a6;
+}
+
+/* BACK TO DESTINATIONS */
+
+body > a {
+    display: inline-block;
+    margin: 20px;
+    color: #2474a6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #102b43;
+    color: white;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 65px 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .destination-image {
+        width: 95%;
+        height: 250px;
+    }
+
+    .trip-details {
+        width: 95%;
+        padding: 20px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .form-box,
+    .contact {
+        width: 95%;
+        padding: 20px;
+    }
+}
