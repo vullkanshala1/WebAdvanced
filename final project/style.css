@@ -1,8 +1,5 @@
 
 
-
-/* GENERAL SETTINGS */
-
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +14,6 @@ body {
     text-align: center;
 }
 
-/* HEADER */
 
 header {
     background: linear-gradient(135deg, #123456, #2474a6);
@@ -38,7 +34,7 @@ header p {
     font-size: 17px;
 }
 
-/* NAVIGATION */
+
 
 nav {
     background-color: #102b43;
@@ -57,7 +53,7 @@ nav a:hover {
     color: #ffbd59;
 }
 
-/* HOMEPAGE */
+
 
 .hero {
     padding: 100px 20px;
@@ -75,7 +71,7 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-/* BUTTONS */
+
 
 .button,
 .form-box button,
@@ -99,7 +95,6 @@ nav a:hover {
     color: #222;
 }
 
-/* TITLES */
 
 .title {
     font-size: 30px;
@@ -107,7 +102,7 @@ nav a:hover {
     margin: 35px 10px;
 }
 
-/* DESTINATION AND PLAN CONTAINER */
+
 
 .container {
     display: grid;
@@ -118,7 +113,7 @@ nav a:hover {
     padding: 20px;
 }
 
-/* CARDS */
+
 
 .card {
     background-color: white;
@@ -149,7 +144,6 @@ nav a:hover {
     margin: 10px 0;
 }
 
-/* DESTINATION IMAGES */
 
 .card img {
     width: 100%;
@@ -158,7 +152,6 @@ nav a:hover {
     border-radius: 9px;
 }
 
-/* DESTINATION LINKS */
 
 .trip-link {
     display: block;
@@ -172,7 +165,6 @@ nav a:hover {
     margin-top: 12px;
 }
 
-/* CITY PAGE IMAGES */
 
 .destination-image {
     display: block;
@@ -185,7 +177,7 @@ nav a:hover {
     box-shadow: 0 5px 20px rgba(0,0,0,0.15);
 }
 
-/* CITY FACTS */
+
 
 .trip-details {
     background-color: white;
@@ -207,7 +199,7 @@ nav a:hover {
     font-size: 17px;
 }
 
-/* BOOKING FORM */
+
 
 .form-box,
 .contact {
@@ -226,7 +218,7 @@ nav a:hover {
     margin-bottom: 20px;
 }
 
-/* INPUTS */
+
 
 .form-box input,
 .contact input,
@@ -256,7 +248,6 @@ nav a:hover {
     border-color: #2474a6;
 }
 
-/* BACK TO DESTINATIONS */
 
 body > a {
     display: inline-block;
@@ -266,7 +257,7 @@ body > a {
     font-weight: bold;
 }
 
-/* FOOTER */
+
 
 footer {
     background-color: #102b43;
@@ -275,7 +266,7 @@ footer {
     margin-top: 40px;
 }
 
-/* MOBILE RESPONSIVE */
+
 
 @media (max-width: 600px) {
 
